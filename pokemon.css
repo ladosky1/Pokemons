@@ -1,0 +1,58 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: hsl(0, 0%, 60%);
+}
+#container{
+    background-color: hsl(0, 8%, 90%);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 10px hsl(0, 8%, 3%);
+    text-align: center;
+}
+#userBox input{
+    padding: 10px;
+    border: 2px solid hsl(0, 1%, 29%);
+    border-radius: 5px;
+    min-width: 200px;
+    font-size: 1.1rem;
+}
+#userBox button{
+    cursor: pointer;
+    padding: 10px 10px;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 10px;
+    background-color: hsl(0, 3%, 30%);
+    color: white;
+}
+#userBox button:hover{
+    background-color: hsl(0, 3%, 40%);
+}
+#userBox button:active{
+    background-color: hsl(0, 3%, 50%);
+}
+#pokeFeatures img{
+    width: 150px;
+    height: 150px;
+    margin: 20px;
+    border: 2px solid hsl(0, 1%, 29%);
+    border-radius: 10px;
+    display: none;
+}
+#pokemonType, #pokemonAbility1, #pokemonAbility2{
+    font-size: 1.5rem;
+    margin: 10px 0;
+}
+#Loading{
+    font-size: 1.2rem;
+    margin-top: 10px;
+    content: '⏳';
+    animation: spin 1s linear infinite;
+}
+@keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}

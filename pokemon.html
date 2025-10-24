@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="pokemon.css">
+    <title>Pokemon Generator</title>
+</head>
+<body>
+    <div id="container">
+        <div id="userBox">
+            <input type="text" id="pokemonName" placeholder="Enter Pokemon Name">
+            <button onclick="fetchData()">Search Pokemon</button>
+        </div>
+        <div id="pokeFeatures">
+                <img src="" id="pokemonImage1" alt="pokemon Sprite 1">
+                <img src="" id="pokemonImage2" alt="pokemon sprite 2">
+            <div id="pokemonType"></div>
+            <div id="pokemonAbility1"></div>
+            <div id="pokemonAbility2"></div>
+        </div>
+        <div id="Loading" style="display: none;">⏳</div>
+    </div>
+    <script src="pokemon.js"></script>
+</body>
+</html>
